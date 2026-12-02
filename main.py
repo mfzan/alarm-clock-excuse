@@ -7,14 +7,15 @@ byte, to /output/entry.txt, where the bounty's gate checks it (UTF-8,
 a single line, 1 to 100 characters) and the judge reads it.
 
 The joke: the clock did not break, forget, or run out of power. It
-pressed its own snooze button -- twice -- and enjoyed it.
+hit snooze on itself -- and the owner was just collateral damage.
 """
 
 import os
 import sys
 
-# First draft of the excuse; revised in a later commit.
-EXCUSE = "I hit my own snooze button. Twice. It felt amazing."
+# The final excuse, revised: the clock snoozed itself, and the owner
+# was only collateral damage -- a sharper punch than the first draft.
+EXCUSE = "I hit snooze on myself. You were just collateral damage."
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 100
